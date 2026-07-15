@@ -6,7 +6,8 @@ function About() {
 
       <p>
         I am learning full stack development using MERN stack.
-        I enjoy solving problems and creating websites.
+        I enjoy solving problems and creating websites.I love 
+        my job too.
       </p>
 
 
